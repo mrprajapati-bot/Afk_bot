@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Agent no.1",
   "bot-account": {
     "username": "Technoblade",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "mcpvpslo.falixsrv.me",
-    "port": 23523,
+    "ip": "Friendly_zone.aternos.me",
+    "port": 62017,
     "version": "1.21.1"
   },
   "position": {
